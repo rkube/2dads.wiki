@@ -53,5 +53,5 @@ Configuration:
 
 [f6]: http://chart.apis.google.com/chart?cht=tx&chl=\mathcal{L}_\theta=0
 [f7]: http://chart.apis.google.com/chart?cht=tx&chl=\mathcal{L}_\Omega=-\frac{\partial\theta}{\partial\ y}
-[f8]: http://chart.apis.google.com/chart?cht=tx&chl=\mathcal{L}_\Omega=-\frac{\partial\theta\tau}{\partial\ y}
+[f8]: http://chart.apis.google.com/chart?cht=tx&chl=\mathcal{L}_\Omega=-\frac{\partial(\theta\tau)}{\partial\ y}
 [f9]: http://chart.apis.google.com/chart?cht=tx&chl=\mathcal{L}_\tau=0
