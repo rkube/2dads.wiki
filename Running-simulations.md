@@ -2,7 +2,8 @@
 Each simulation is to be run in a separate directory. The binary does not need to be in the current working
 directory, a link is sufficient.
 
-Upon start, 2dads reads configuration from input.json.
+Upon start, 2dads reads configuration from input.json. Output of the specified fields is written
+in output.h5. Diagnostic output is written as plain text into various dat files.
 
 ***
 Configuration
