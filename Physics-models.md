@@ -17,15 +17,28 @@ L denotes a linear operator, is definition defines the physics models defined by
 ## 2d cold interchange model, linearized
 Interchange turbulence with constant temperature and small density fluctuations.
 Do not take the logarithm of the density
+
 ![f6]
 
 ![f7]
 
 Configuration:
-* rhs_theta: "
+* rhs_theta: "rhs_theta_lin"
+* rhs_omega: "rhs_omega_ic"
+* rhs_tau: "rhs_tau_null"
 
+## 2d hot interchange model
 
-## 3d hot interchange model
+![f6]
+
+![f8]
+
+![f9]
+
+Configuration:
+* rhs_theta: "rhs_theta_lin"
+* rhs_omega: "rhs_omega_ic"
+* rhs_tau: "rhs_tau_lin"
 
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\frac{\partial}{\partial\ t}\theta=\left\{\theta,\ \phi\right}%2B\mathcal{L}_\theta\left(\theta,\tau,\phi\right)
@@ -40,3 +53,5 @@ Configuration:
 
 [f6]: http://chart.apis.google.com/chart?cht=tx&chl=\mathcal{L}_\theta=0
 [f7]: http://chart.apis.google.com/chart?cht=tx&chl=\mathcal{L}_\Omega=-\frac{\partial\theta}{\partial\ y}
+[f8]: http://chart.apis.google.com/chart?cht=tx&chl=\mathcal{L}_\Omega=-\frac{\partial\theta\tau}{\partial\ y}
+[f9]: http://chart.apis.google.com/chart?cht=tx&chl=\mathcal{L}_\tau=0
