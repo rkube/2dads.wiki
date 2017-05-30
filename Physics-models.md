@@ -25,10 +25,11 @@ Do not take the logarithm of the density
 Configuration:
 * rhs_theta: "rhs_theta_lin". Parameters:
     * 0: Diffusion coefficient for theta
-* rhs_omega: "rhs_omega_ic"
+* rhs_omega: "rhs_omega_ic". Parameters:
     * 0: Diffusion coefficient for omega
     * 1: kappa
-* rhs_tau: "rhs_tau_null"
+* rhs_tau: "rhs_tau_null". Parameters:
+    * 0: Diffusion coefficient for tau
 
 ## 2d hot interchange model
 
