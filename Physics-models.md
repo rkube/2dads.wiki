@@ -23,8 +23,11 @@ Do not take the logarithm of the density
 ![f7]
 
 Configuration:
-* rhs_theta: "rhs_theta_lin"
+* rhs_theta: "rhs_theta_lin". Parameters:
+    * 0: Diffusion coefficient for theta
 * rhs_omega: "rhs_omega_ic"
+    * 0: Diffusion coefficient for omega
+    * 1: kappa
 * rhs_tau: "rhs_tau_null"
 
 ## 2d hot interchange model
@@ -52,6 +55,6 @@ Configuration:
 [f5]: http://chart.apis.google.com/chart?cht=tx&chl=\left{f,g\right}=\partial\_x(f\partial\_y\ g)\ -\ \partial\_y(f\partial_x\ g)
 
 [f6]: http://chart.apis.google.com/chart?cht=tx&chl=\mathcal{L}_\theta=0
-[f7]: http://chart.apis.google.com/chart?cht=tx&chl=\mathcal{L}_\Omega=-\frac{\partial\theta}{\partial\ y}
+[f7]: http://chart.apis.google.com/chart?cht=tx&chl=\mathcal{L}_\Omega=-\kappa\frac{\partial\theta}{\partial\ y}
 [f8]: http://chart.apis.google.com/chart?cht=tx&chl=\mathcal{L}_\Omega=-\frac{\partial(\theta\tau)}{\partial\ y}
 [f9]: http://chart.apis.google.com/chart?cht=tx&chl=\mathcal{L}_\tau=0
